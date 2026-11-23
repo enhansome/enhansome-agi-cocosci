@@ -140,7 +140,7 @@
                     "open_issues": 91,
                     "owner": "facebookresearch",
                     "repo": "ImageBind",
-                    "stars": 9085,
+                    "stars": 9086,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -280,7 +280,7 @@
                     "open_issues": 0,
                     "owner": "gboeing",
                     "repo": "osmnx",
-                    "stars": 5907,
+                    "stars": 5908,
                     "topics": [
                       "geography",
                       "geospatial",
@@ -963,7 +963,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T02:32:55.046Z",
+    "last_updated": "2026-11-23T03:00:19.879Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list for Artificial General Intelligence, an emerging inter-discipline field that combines artificial intelligence and computational cognitive sciences.",
