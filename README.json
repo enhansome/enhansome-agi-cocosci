@@ -280,7 +280,7 @@
                     "open_issues": 0,
                     "owner": "gboeing",
                     "repo": "osmnx",
-                    "stars": 5908,
+                    "stars": 5909,
                     "topics": [
                       "geography",
                       "geospatial",
@@ -754,7 +754,7 @@
                     "open_issues": 171,
                     "owner": "jacobgil",
                     "repo": "pytorch-grad-cam",
-                    "stars": 13016,
+                    "stars": 13018,
                     "topics": [
                       "class-activation-maps",
                       "computer-vision",
@@ -963,7 +963,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T04:59:19.630Z",
+    "last_updated": "2026-11-26T04:17:38.162Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list for Artificial General Intelligence, an emerging inter-discipline field that combines artificial intelligence and computational cognitive sciences.",
@@ -975,7 +975,7 @@
       "open_issues": 2,
       "owner": "SHI-Yu-Zhe",
       "repo": "awesome-agi-cocosci",
-      "stars": 399,
+      "stars": 400,
       "topics": [
         "abduction",
         "analogy",
