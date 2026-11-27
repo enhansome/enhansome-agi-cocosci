@@ -140,7 +140,7 @@
                     "open_issues": 92,
                     "owner": "facebookresearch",
                     "repo": "ImageBind",
-                    "stars": 9086,
+                    "stars": 9087,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -280,7 +280,7 @@
                     "open_issues": 0,
                     "owner": "gboeing",
                     "repo": "osmnx",
-                    "stars": 5909,
+                    "stars": 5912,
                     "topics": [
                       "geography",
                       "geospatial",
@@ -437,7 +437,7 @@
                     "open_issues": 9,
                     "owner": "tonybeltramelli",
                     "repo": "pix2code",
-                    "stars": 12008,
+                    "stars": 12009,
                     "topics": [
                       "datasets",
                       "deep-learning",
@@ -712,7 +712,7 @@
                     "open_issues": 17,
                     "owner": "alvinwan",
                     "repo": "neural-backed-decision-trees",
-                    "stars": 625,
+                    "stars": 627,
                     "topics": [
                       "cifar10",
                       "cifar100",
@@ -754,7 +754,7 @@
                     "open_issues": 171,
                     "owner": "jacobgil",
                     "repo": "pytorch-grad-cam",
-                    "stars": 13018,
+                    "stars": 13020,
                     "topics": [
                       "class-activation-maps",
                       "computer-vision",
@@ -963,7 +963,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T04:17:38.162Z",
+    "last_updated": "2026-11-27T04:27:09.274Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list for Artificial General Intelligence, an emerging inter-discipline field that combines artificial intelligence and computational cognitive sciences.",
