@@ -56,7 +56,7 @@
                     "open_issues": 6,
                     "owner": "ruiqigao",
                     "repo": "recovery_likelihood",
-                    "stars": 54,
+                    "stars": 53,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -140,7 +140,7 @@
                     "open_issues": 94,
                     "owner": "facebookresearch",
                     "repo": "ImageBind",
-                    "stars": 9087,
+                    "stars": 9090,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -161,7 +161,7 @@
                     "open_issues": 4,
                     "owner": "YunzhuLi",
                     "repo": "VisGel",
-                    "stars": 78,
+                    "stars": 79,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -179,10 +179,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2023-08-31T16:00:39Z",
-                    "open_issues": 4,
+                    "open_issues": 5,
                     "owner": "osmoai",
                     "repo": "publications",
-                    "stars": 32,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -200,10 +200,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2023-08-31T16:00:39Z",
-                    "open_issues": 4,
+                    "open_issues": 5,
                     "owner": "osmoai",
                     "repo": "publications",
-                    "stars": 32,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -276,11 +276,11 @@
                     "id": 64045935,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-18T21:40:03Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-12-13T04:24:05Z",
+                    "open_issues": 0,
                     "owner": "gboeing",
                     "repo": "osmnx",
-                    "stars": 5915,
+                    "stars": 5960,
                     "topics": [
                       "geography",
                       "geospatial",
@@ -377,13 +377,13 @@
                   "repo_info": {
                     "archived": true,
                     "description": "Custom notebook extension that utilizes a new domain specific language, Chemical Markdown Language (CMDL), to assist in documentation of experiments for small molecule chemistry and polymer chemistry.",
-                    "homepage": null,
+                    "homepage": "https://ibm-labs.github.io/ibm-materials-notebook/",
                     "id": 575722610,
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-09-10T22:17:39Z",
                     "open_issues": 6,
-                    "owner": "IBM",
+                    "owner": "IBM-Labs",
                     "repo": "ibm-materials-notebook",
                     "stars": 17,
                     "topics": [
@@ -437,7 +437,7 @@
                     "open_issues": 9,
                     "owner": "tonybeltramelli",
                     "repo": "pix2code",
-                    "stars": 12007,
+                    "stars": 12008,
                     "topics": [
                       "datasets",
                       "deep-learning",
@@ -629,7 +629,7 @@
                     "open_issues": 1,
                     "owner": "google-deepmind",
                     "repo": "dm_fast_mapping",
-                    "stars": 55,
+                    "stars": 56,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -685,7 +685,7 @@
                     "open_issues": 36,
                     "owner": "LAMDA-NJU",
                     "repo": "Deep-Forest",
-                    "stars": 961,
+                    "stars": 962,
                     "topics": [
                       "deep-forest",
                       "ensemble-learning",
@@ -712,7 +712,7 @@
                     "open_issues": 17,
                     "owner": "alvinwan",
                     "repo": "neural-backed-decision-trees",
-                    "stars": 627,
+                    "stars": 626,
                     "topics": [
                       "cifar10",
                       "cifar100",
@@ -750,11 +750,11 @@
                     "id": 92983437,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-01T05:07:17Z",
-                    "open_issues": 173,
+                    "last_commit": "2026-12-13T04:57:30Z",
+                    "open_issues": 179,
                     "owner": "jacobgil",
                     "repo": "pytorch-grad-cam",
-                    "stars": 13022,
+                    "stars": 13029,
                     "topics": [
                       "class-activation-maps",
                       "computer-vision",
@@ -902,10 +902,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2024-08-02T07:31:26Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "lishiqianhugh",
                     "repo": "Intuitive_Physics_Reading_List",
-                    "stars": 23,
+                    "stars": 22,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -938,7 +938,7 @@
                 "open_issues": 30,
                 "owner": "JosephKJ",
                 "repo": "OWOD",
-                "stars": 1073,
+                "stars": 1074,
                 "topics": [
                   "continual-learning",
                   "contrastive-learning",
@@ -963,7 +963,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:45:14.741Z",
+    "last_updated": "2026-12-30T04:04:03.057Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list for Artificial General Intelligence, an emerging inter-discipline field that combines artificial intelligence and computational cognitive sciences.",
@@ -972,10 +972,10 @@
       "language": "TeX",
       "license": "CC0-1.0",
       "last_commit": "2026-04-04T00:47:09Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "SHI-Yu-Zhe",
       "repo": "awesome-agi-cocosci",
-      "stars": 400,
+      "stars": 404,
       "topics": [
         "abduction",
         "analogy",
