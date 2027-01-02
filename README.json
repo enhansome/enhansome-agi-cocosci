@@ -276,11 +276,11 @@
                     "id": 64045935,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-12-13T04:24:05Z",
+                    "last_commit": "2027-01-01T16:10:29Z",
                     "open_issues": 0,
                     "owner": "gboeing",
                     "repo": "osmnx",
-                    "stars": 5960,
+                    "stars": 5964,
                     "topics": [
                       "geography",
                       "geospatial",
@@ -364,7 +364,7 @@
                     "open_issues": 60,
                     "owner": "zenna",
                     "repo": "Omega.jl",
-                    "stars": 179,
+                    "stars": 180,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:14:57.962Z"
@@ -751,7 +751,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-12-13T04:57:30Z",
-                    "open_issues": 179,
+                    "open_issues": 180,
                     "owner": "jacobgil",
                     "repo": "pytorch-grad-cam",
                     "stars": 13029,
@@ -938,7 +938,7 @@
                 "open_issues": 30,
                 "owner": "JosephKJ",
                 "repo": "OWOD",
-                "stars": 1074,
+                "stars": 1072,
                 "topics": [
                   "continual-learning",
                   "contrastive-learning",
@@ -963,7 +963,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:04:03.057Z",
+    "last_updated": "2027-01-02T02:47:04.875Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome & curated list for Artificial General Intelligence, an emerging inter-discipline field that combines artificial intelligence and computational cognitive sciences.",
